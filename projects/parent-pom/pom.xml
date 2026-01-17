@@ -4,14 +4,14 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.lordofthetales</groupId>
-    <artifactId>lordofthetales-parent</artifactId>
+    <groupId>com.argonathsystems</groupId>
+    <artifactId>argonathsystems-parent</artifactId>
     <version>1.0.0-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <name>LordOfTheTales Parent POM</name>
-    <description>Parent POM for all LordOfTheTales modules</description>
-    <url>https://github.com/lordofthetales/lordofthetales</url>
+    <name>ArgonathSystems Parent POM</name>
+    <description>Parent POM for all ArgonathSystems modules</description>
+    <url>https://github.com/argonathsystems/argonathsystems</url>
 
     <licenses>
         <license>
@@ -22,9 +22,9 @@
 
     <developers>
         <developer>
-            <id>lordofthetales</id>
-            <name>LordOfTheTales Team</name>
-            <email>dev@lordofthetales.com</email>
+            <id>argonathsystems</id>
+            <name>ArgonathSystems Team</name>
+            <email>dev@argonathsystems.com</email>
         </developer>
     </developers>
 
@@ -70,28 +70,28 @@
             </dependency>
 
             <!-- =====================================================
-                 LORDOFTHETALES FRAMEWORK MODULES
+                 ARGONATHSYSTEMS FRAMEWORK MODULES
                  ===================================================== -->
             <dependency>
-                <groupId>com.lordofthetales.framework</groupId>
+                <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>accessor-api</artifactId>
                 <version>${project.version}</version>
             </dependency>
 
             <dependency>
-                <groupId>com.lordofthetales.framework</groupId>
+                <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>core-lib</artifactId>
                 <version>${project.version}</version>
             </dependency>
 
             <dependency>
-                <groupId>com.lordofthetales.framework</groupId>
+                <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>condition-framework</artifactId>
                 <version>${project.version}</version>
             </dependency>
 
             <dependency>
-                <groupId>com.lordofthetales.framework</groupId>
+                <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>objective-tracking</artifactId>
                 <version>${project.version}</version>
             </dependency>
