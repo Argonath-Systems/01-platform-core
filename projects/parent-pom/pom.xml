@@ -97,7 +97,13 @@
             </dependency>
 
             <dependency>
-                <groupId>com.lordofthetales.framework</groupId>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>quest-framework</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>stats-lib</artifactId>
                 <version>${project.version}</version>
             </dependency>
@@ -112,7 +118,7 @@
                  LORDOFTHETALES ADAPTER MODULES
                  ===================================================== -->
             <dependency>
-                <groupId>com.lordofthetales.adapter</groupId>
+                <groupId>com.argonathsystems.adapter</groupId>
                 <artifactId>hytale-adapter</artifactId>
                 <version>${project.version}</version>
             </dependency>
