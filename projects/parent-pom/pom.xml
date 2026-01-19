@@ -38,6 +38,7 @@
 
         <!-- Dependency Versions -->
         <hytale.version>1.0-SNAPSHOT</hytale.version>
+        <maven.javadoc.skip>true</maven.javadoc.skip>
         <junit.version>5.10.1</junit.version>
         <mockito.version>5.8.0</mockito.version>
         <assertj.version>3.24.2</assertj.version>
@@ -342,6 +343,14 @@
                 </plugin>
             </plugins>
         </pluginManagement>
+
+        <plugins>
+            <!-- JavaDoc Plugin (Enabled by default but skipped via property) -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-javadoc-plugin</artifactId>
+            </plugin>
+        </plugins>
     </build>
 
     <profiles>
