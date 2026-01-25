@@ -1,4 +1,4 @@
-# Platform Core - Parent POM for Lord of the Tales
+# Platform Core - Parent POM for Argonath Systems
 
 ## 📋 Project Information
 
@@ -10,7 +10,7 @@
 
 ## 🎯 Purpose
 
-The **Platform Core** is the root parent POM that defines the build infrastructure for the entire Lord of the Tales ecosystem. It centralizes dependency management, compiler configuration, plugin versions, and build profiles to ensure consistency across all 15+ repositories.
+The **Platform Core** is the root parent POM that defines the build infrastructure for the entire Argonath Systems ecosystem. It centralizes dependency management, compiler configuration, plugin versions, and build profiles to ensure consistency across all 15+ repositories.
 
 ## 📦 What's Included
 
@@ -76,7 +76,7 @@ Platform Core (Parent POM)
 
 ## 🏷️ Tags
 
-`parent-pom` `build-infrastructure` `maven` `java-25` `hytale` `lord-of-the-tales` `dependency-management` `argonath-systems`
+`parent-pom` `build-infrastructure` `maven` `java-25` `hytale` `argonath` `dependency-management` `argonath-systems`
 
 ## 🔗 Links
 
