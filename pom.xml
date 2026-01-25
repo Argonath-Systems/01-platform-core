@@ -105,7 +105,7 @@
 
             <dependency>
                 <groupId>com.argonathsystems.framework</groupId>
-                <artifactId>stats-lib</artifactId>
+                <artifactId>argonath-hall-stats</artifactId>
                 <version>${project.version}</version>
             </dependency>
 
