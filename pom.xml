@@ -124,6 +124,12 @@
                 <version>${project.version}</version>
             </dependency>
 
+            <dependency>
+                <groupId>com.argonathsystems.adapter</groupId>
+                <artifactId>argonath-mod-api-adapter</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+
             <!-- =====================================================
                  UTILITY LIBRARIES
                  ===================================================== -->
