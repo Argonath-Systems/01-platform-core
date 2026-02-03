@@ -12,6 +12,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Core functionality implementation
 
 ### Changed
+- Updated Java version from 21 to 25 across all modules
+- Enabled JDK 25 preview features project-wide
 
 ### Deprecated
 
