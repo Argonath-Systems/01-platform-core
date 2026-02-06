@@ -38,6 +38,7 @@
 
         <!-- Dependency Versions -->
         <hytale.version>1.0-SNAPSHOT</hytale.version>
+        <argonath.framework.version>1.0.0-SNAPSHOT</argonath.framework.version>
         <maven.javadoc.skip>true</maven.javadoc.skip>
         <junit.version>5.10.1</junit.version>
         <mockito.version>5.8.0</mockito.version>
@@ -76,43 +77,121 @@
             <dependency>
                 <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>argonath-grey-havens-accessor</artifactId>
-                <version>${project.version}</version>
+                <version>${argonath.framework.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>argonath-bag-end-core</artifactId>
-                <version>${project.version}</version>
+                <version>${argonath.framework.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>argonath-council-condition</artifactId>
-                <version>${project.version}</version>
+                <version>${argonath.framework.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>argonath-ring-quest-objective</artifactId>
-                <version>${project.version}</version>
+                <version>${argonath.framework.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>argonath-fellowship-quest</artifactId>
-                <version>${project.version}</version>
+                <version>${argonath.framework.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>argonath-hall-stats</artifactId>
-                <version>${project.version}</version>
+                <version>${argonath.framework.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>argonath-erebor-storage</artifactId>
-                <version>${project.version}</version>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-shire-config</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-shire-webserver</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-elvish-text</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-palantir-command</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-prancing-pony-npc</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-affix-framework</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-mint-currency</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-aegis-protection</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-arda-worldgen</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-world-manager</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-helm-combat</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-rivendell-ui</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-framework-loader</artifactId>
+                <version>${argonath.framework.version}</version>
             </dependency>
 
             <!-- =====================================================
@@ -121,13 +200,13 @@
             <dependency>
                 <groupId>com.argonathsystems.adapter</groupId>
                 <artifactId>argonath-gandalfs-bridge-adapter</artifactId>
-                <version>${project.version}</version>
+                <version>${argonath.framework.version}</version>
             </dependency>
 
             <dependency>
                 <groupId>com.argonathsystems.adapter</groupId>
                 <artifactId>argonath-mod-api-adapter</artifactId>
-                <version>${project.version}</version>
+                <version>${argonath.framework.version}</version>
             </dependency>
 
             <!-- =====================================================
