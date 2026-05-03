@@ -148,6 +148,12 @@
 
             <dependency>
                 <groupId>com.argonathsystems.framework</groupId>
+                <artifactId>argonath-mobs-framework</artifactId>
+                <version>${argonath.framework.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>com.argonathsystems.framework</groupId>
                 <artifactId>argonath-affix-framework</artifactId>
                 <version>${argonath.framework.version}</version>
             </dependency>
